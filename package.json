@@ -40,7 +40,7 @@
   "license": "Unlicense",
   "repository": {
     "type": "git",
-    "url": "https://github.com/umarise/anchor-sdk-node"
+    "url": "git+https://github.com/umarise/anchor-sdk-node.git"
   },
   "homepage": "https://umarise.com/technical",
   "engines": {
